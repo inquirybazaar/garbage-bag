@@ -100,8 +100,16 @@ export default function ContactPage() {
           <div className="bg-green-700 text-white p-6 md:p-8 rounded-2xl shadow-lg text-center">
             <Phone size={40} className="mx-auto mb-4" />
             <h3 className="text-xl font-bold mb-2">Call Us</h3>
-            <p className="text-lg">+91-8810422935</p>
-            <p className="text-lg">+91-9810057441</p>
+            <p className="text-lg">
+              <a className="hover:underline" href="tel:+918810422935">
+                +91-8810422935
+              </a>
+            </p>
+            <p className="text-lg">
+              <a className="hover:underline" href="tel:+919810057441">
+                +91-9810057441
+              </a>
+            </p>
           </div>
 
           {/* Email */}
@@ -110,17 +118,29 @@ export default function ContactPage() {
             <h3 className="text-xl font-bold text-green-700 mb-2">
               Email Address
             </h3>
-            <p className="text-gray-800 text-lg">info@polywell.co.in</p>
+            <p className="text-gray-800 text-lg">
+              <a
+                className="hover:underline"
+                href="mailto:info@polywell.co.in"
+              >
+                info@polywell.co.in
+              </a>
+            </p>
           </div>
 
           {/* Address */}
           <div className="bg-green-700 text-white p-6 md:p-8 rounded-2xl shadow-lg text-center">
             <MapPin size={40} className="mx-auto mb-4" />
             <h3 className="text-xl font-bold mb-2">Factory Address</h3>
-            <p>
+            <a
+              className="hover:underline"
+              href="https://www.google.com/maps?cid=7750430781503441740&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAMYASAF"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               Address - 110, Satya Bhawan, 36 Community Center, Wazirpur
               Industrial Area, New Delhi-110052
-            </p>
+            </a>
           </div>
         </div>
 
@@ -170,10 +190,10 @@ export default function ContactPage() {
                   onChange={(e) => setRequirement(e.target.value)}
                 >
                   <option value="">Select Product</option>
-                  <option value="Black Garbage Bags">
+                  <option value="Biodegradable Garbage Bags">
                     Biodegradable Garbage Bags
                   </option>
-                  <option value="Green Garbage Bags">
+                  <option value="Disposable Garbage Bags">
                     Disposable Garbage Bags
                   </option>
                   <option value="Biomedical Waste Bags">

@@ -40,19 +40,39 @@ const Footer = () => {
           </h3>
           <p className="text-md flex items-start gap-2 mb-1">
             <FaMapMarkerAlt className="mt-1 text-yellow-500" size={30} />
-            Office Address - 110, Satya Bhawan, 36 Community Center, Wazirpur Industrial Area, New Delhi-110052
+            <a
+              href="https://www.google.com/maps?cid=7750430781503441740&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAMYASAF"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-yellow-500"
+            >
+              Office Address - 110, Satya Bhawan, 36 Community Center, Wazirpur
+              Industrial Area, New Delhi-110052
+            </a>
           </p>
           <p className="text-md flex items-start gap-2 mb-3">
             Manufacturing Address Spread Across Delhi NCR
           </p>
           <p className="text-sm flex items-center gap-2 mb-2">
-            <FaPhoneAlt className="text-yellow-500" /> +91-8810422935
+            <FaPhoneAlt className="text-yellow-500" />
+            <a href="tel:+918810422935" className="hover:text-yellow-500">
+              +91-8810422935
+            </a>
           </p>
           <p className="text-sm flex items-center gap-2 mb-2">
-            <FaPhoneAlt className="text-yellow-500" /> +91-9810057441 
+            <FaPhoneAlt className="text-yellow-500" />
+            <a href="tel:+919810057441" className="hover:text-yellow-500">
+              +91-9810057441
+            </a>
           </p>
           <p className="text-sm flex items-center gap-2 mb-4">
-            <FaEnvelope className="text-yellow-500" /> info@polywell.co.in
+            <FaEnvelope className="text-yellow-500" />
+            <a
+              href="mailto:info@polywell.co.in"
+              className="hover:text-yellow-500"
+            >
+              info@polywell.co.in
+            </a>
           </p>
       
          
@@ -206,9 +226,11 @@ const Footer = () => {
       <div className="bg-black text-gray-300 text-center text-sm py-3 px-4 flex flex-col md:flex-row justify-between items-center">
         <p>Copyright © 2026 Polywell. All Right Reserved.</p>
         <p>
-          Website Designed  By Promozione Branding Pvt. Ltd.{" "}
+          Website Designed  By Inquiry Bazaar Pvt. Ltd.{" "}
           <a
-            href="https://promozionebranding.com/"
+           target="_blank"
+  rel="noopener noreferrer"
+            href="https://inquirybazaar.com/"
             className="hover:text-yellow-500 underline"
           >
             Website Designing Company.
